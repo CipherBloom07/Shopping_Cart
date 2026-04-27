@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vegetable & Fruits Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Vegetable & Fruits</h1>
+  <div id="product-list" class="grid"></div>
+
+  <h2>Your Cart</h2>
+  <div class="table-wrapper">
+    <table id="cart-table">
+      <thead>
+        <tr>
+          <th>Item</th><th>Price</th><th>Qty</th><th>Total</th><th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="cart-body"></tbody>
+    </table>
+  </div>
+  <p><strong>Grand Total:</strong> $<span id="grand-total">0.00</span></p>
+  <button id="checkout-btn">Proceed to Checkout</button>
+
+  <div id="receipt" class="hidden">
+    <h2>Receipt</h2>
+    <pre id="receipt-content"></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
