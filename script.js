@@ -1,11 +1,11 @@
 // Product catalog with images
 const products = [
-  { name: "Fresh Onion - 1 KG", price: 1.50, img: "images/onions.png" },
-  { name: "Cauliflower - 1 KG", price: 1.50, img: "images/cauliflower.png" },
-  { name: "Ladies Finger - 1 KG", price: 1.50, img: "images/ladiesfinger.png" },
-  { name: "Potato - 1 KG", price: 1.50, img: "images/potato.png" },
-  { name: "Tomato - 1 KG", price: 1.50, img: "images/tomato.png" },
-  { name: "Garlic - 1 KG", price: 1.50, img: "images/garlic.png" }
+  { name: "Fresh Onion - 1 KG", price: 1.50, img: "onions.png" },
+  { name: "Cauliflower - 1 KG", price: 1.50, img: "cauliflower.png" },
+  { name: "Ladies Finger - 1 KG", price: 1.50, img: "ladiesfinger.png" },
+  { name: "Potato - 1 KG", price: 1.50, img: "potato.png" },
+  { name: "Tomato - 1 KG", price: 1.50, img: "tomato.png" },
+  { name: "Garlic - 1 KG", price: 1.50, img: "garlic.png" }
 ];
 
 let cart = [];
